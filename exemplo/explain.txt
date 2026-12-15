@@ -1,0 +1,5 @@
+Seq Scan on pedidos  (cost=0.00..18432.50 rows=120000 width=96)
+  Filter: (cliente_id = 42)
+Index Scan using idx_clientes_email on clientes  (cost=0.42..8.44 rows=1 width=64)
+  Index Cond: (email = 'ana@exemplo.com')
+Nested Loop  (cost=0.85..25000.10 rows=45000 width=40)

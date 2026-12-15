@@ -1,0 +1,13 @@
+SELECT * FROM pedidos WHERE cliente_id = 42 ORDER BY criado_em DESC;
+SELECT * FROM pedidos WHERE cliente_id = 77 ORDER BY criado_em DESC;
+SELECT id, total FROM pedidos WHERE status = 'aberto';
+SELECT nome FROM clientes WHERE LOWER(email) = 'ana@exemplo.com';
+SELECT * FROM produtos WHERE nome LIKE '%cadeira%';
+SELECT item_id FROM pedido_itens WHERE pedido_id = 101;
+SELECT item_id FROM pedido_itens WHERE pedido_id = 102;
+SELECT item_id FROM pedido_itens WHERE pedido_id = 103;
+SELECT item_id FROM pedido_itens WHERE pedido_id = 104;
+SELECT item_id FROM pedido_itens WHERE pedido_id = 105;
+SELECT item_id FROM pedido_itens WHERE pedido_id = 106;
+SELECT p.id FROM pedidos p JOIN clientes c WHERE c.ativo = 1;
+DELETE FROM sessoes WHERE expira_em < '2026-01-01';
